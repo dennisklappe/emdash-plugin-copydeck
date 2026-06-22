@@ -1,0 +1,35 @@
+{
+  "name": "emdash-plugin-copydeck",
+  "version": "0.1.0",
+  "description": "Edit key/value copy in EmDash as clean labeled fields, without exposing the lookup keys to editors.",
+  "type": "module",
+  "main": "src/index.ts",
+  "exports": {
+    ".": "./src/index.ts",
+    "./admin": "./src/admin.tsx"
+  },
+  "files": [
+    "src"
+  ],
+  "keywords": [
+    "emdash",
+    "cms",
+    "plugin",
+    "field-widget"
+  ],
+  "author": "Dennis Klappe",
+  "license": "MIT",
+  "homepage": "https://github.com/dennisklappe/emdash-plugin-copydeck#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dennisklappe/emdash-plugin-copydeck.git"
+  },
+  "bugs": {
+    "url": "https://github.com/dennisklappe/emdash-plugin-copydeck/issues"
+  },
+  "peerDependencies": {
+    "@cloudflare/kumo": "*",
+    "emdash": ">=0.9.0",
+    "react": "^18.0.0 || ^19.0.0"
+  }
+}
