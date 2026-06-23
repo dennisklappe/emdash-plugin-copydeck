@@ -1,4 +1,4 @@
-# emdash-plugin-copydeck
+# emdash-plugin-blocks
 
 A field widget for [EmDash CMS](https://emdashcms.com) that lets editors change key/value copy as clean, labeled text fields, without ever seeing or being able to break the technical lookup keys the templates rely on.
 
@@ -8,7 +8,7 @@ EmDash repeater sub-fields are all rendered and editable. If you store editable 
 
 ## What this does
 
-`copydeck:list` renders a JSON field that holds an array of objects as **one labeled text box per item**:
+`blocks:list` renders a JSON field that holds an array of objects as **one labeled text box per item**:
 
 - the **title** comes from a configurable key (default `label`)
 - the **editable value** comes from a configurable key (default `value`)
@@ -19,16 +19,16 @@ Editors get a clean list of named fields. The keys stay in the data, invisible a
 ## Install
 
 ```bash
-npm install emdash-plugin-copydeck
+npm install emdash-plugin-blocks
 ```
 
 ```js
 // astro.config.mjs
-import { copydeckPlugin } from "emdash-plugin-copydeck";
+import { blocksPlugin } from "emdash-plugin-blocks";
 
 emdash({
   // ...
-  plugins: [copydeckPlugin()],
+  plugins: [blocksPlugin()],
 });
 ```
 
@@ -40,7 +40,7 @@ Set a `json` field to the widget and point it at your title/value keys:
 {
   slug: "teksten",
   type: "json",
-  widget: "copydeck:list",
+  widget: "blocks:list",
   options: { titleKey: "label", valueKey: "waarde", rows: 2 }
 }
 ```
